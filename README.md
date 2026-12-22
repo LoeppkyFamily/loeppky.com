@@ -9,7 +9,6 @@ This is the GitHub Pages preview of the static website currently served by the
 - [Family homepage](https://loeppkyfamily.github.io/loeppky.com/home/index.html)
 - [Mitchell's page](https://loeppkyfamily.github.io/loeppky.com/mitchell/)
 - [Steve's page](https://loeppkyfamily.github.io/loeppky.com/steven/)
-- [Motion Studios](https://loeppkyfamily.github.io/loeppky.com/motionstudios/Home_Page.html)
 
 The `site/` directory preserves the imported S3 paths. Links between imported
 pages and assets use relative paths so they can work under the GitHub project
