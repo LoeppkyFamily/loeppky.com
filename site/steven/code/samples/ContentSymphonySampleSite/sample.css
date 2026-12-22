@@ -1,0 +1,41 @@
+.viewClass > .x-panel-bwrap > .x-panel-body {
+	background-color: blue;
+}
+
+.viewClass .widgetAClass > .x-panel-bwrap > .x-panel-body {
+	background-color: red;
+}
+
+.viewClass .widgetAClass.left > .x-panel-bwrap > .x-panel-body {
+	background-image:url(../../external/ext-2.1/resources/images/default/grid/arrow-left-white.gif);
+}
+
+.viewClass .widgetAClass.right > .x-panel-bwrap > .x-panel-body {
+	background-image:url(../../external/ext-2.1/resources/images/default/grid/arrow-right-white.gif);
+}
+
+.viewClass .widgetBClass > .x-panel-bwrap > .x-panel-body {
+	background-color: green;
+}
+
+/******************************************/
+
+.viewClass .x-panel-bwrap .x-panel-body {
+	background-color: blue;
+}
+
+.viewClass .widgetAClass .x-panel-bwrap .x-panel-body {
+	background-color: red;
+}
+
+.viewClass .widgetAClass.left .x-panel-bwrap .x-panel-body {
+	background-image:url(../../external/ext-2.1/resources/images/default/grid/arrow-left-white.gif);
+}
+
+.viewClass .widgetAClass.right .x-panel-bwrap .x-panel-body {
+	background-image:url(../../external/ext-2.1/resources/images/default/grid/arrow-right-white.gif);
+}
+
+.viewClass .widgetBClass .x-panel-bwrap .x-panel-body {
+	background-color: green;
+}

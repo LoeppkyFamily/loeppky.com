@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:iweb="http://www.apple.com/iweb" version="2.0">
+  <channel>
+    <title>No Manikins were harmed in the making of these movies</title>
+    <link>http://www.loeppky.com/motionstudios/ROOT/Manikin_Man/Manikin_Man.html</link>
+    <description>Just so you know, for each film we took about 200 pictures!</description>
+    <generator>iWeb 2.0.3</generator>
+    <ttl>60</ttl>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:subtitle>Just so you know, for each film we took about 200 pictures!</itunes:subtitle>
+    <itunes:summary>Just so you know, for each film we took about 200 pictures!</itunes:summary>
+    <language>en</language>
+    <item>
+      <title>Episode 1</title>
+      <link>http://www.loeppky.com/motionstudios/ROOT/Manikin_Man/Entries/2008/2/9_Episode_1.html</link>
+      <guid isPermaLink="false">516be6fe-9a8d-4596-b963-8e56d5dd9353</guid>
+      <pubDate>Sat, 9 Feb 2008 16:21:45 -0800</pubDate>
+      <description>&lt;a href=&quot;http://www.loeppky.com/motionstudios/ROOT/Media/Export%201.mov&quot;&gt;&lt;img src=&quot;http://www.loeppky.com/motionstudios/ROOT/Manikin_Man/Media/Export%201.png&quot; style=&quot;float:left; padding-right:10px; padding-bottom:10px; width:404px; height:269px;&quot;/&gt;&lt;/a&gt;You wish you could do this!</description>
+      <enclosure url="http://www.loeppky.com/motionstudios/ROOT/Media/Export%201.mov" length="7793595" type="video/quicktime"/>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>00:00:22</itunes:duration>
+      <itunes:subtitle>You wish you could do this!</itunes:subtitle>
+      <itunes:summary>You wish you could do this!</itunes:summary>
+    </item>
+    <item>
+      <title>Episode 2</title>
+      <link>http://www.loeppky.com/motionstudios/ROOT/Manikin_Man/Entries/2008/2/9_Episode_2.html</link>
+      <guid isPermaLink="false">604b0ab7-2c04-44c6-88a2-6673cdcc7b92</guid>
+      <pubDate>Sat, 9 Feb 2008 16:18:59 -0800</pubDate>
+      <description>&lt;a href=&quot;http://www.loeppky.com/motionstudios/ROOT/Media/Sequence%202.m4v&quot;&gt;&lt;img src=&quot;http://www.loeppky.com/motionstudios/ROOT/Manikin_Man/Media/Sequence%202.png&quot; style=&quot;float:left; padding-right:10px; padding-bottom:10px; width:404px; height:269px;&quot;/&gt;&lt;/a&gt;Chuck Norris is so fast he can run around the world and punch himself in the back of the head!</description>
+      <enclosure url="http://www.loeppky.com/motionstudios/ROOT/Media/Sequence%202.m4v" length="5280804" type="video/x-m4v"/>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>00:00:24</itunes:duration>
+      <itunes:subtitle>Chuck Norris is so fast he can run around the world and punch himself in the back of the head!</itunes:subtitle>
+      <itunes:summary>Chuck Norris is so fast he can run around the world and punch himself in the back of the head!</itunes:summary>
+    </item>
+  </channel>
+</rss>

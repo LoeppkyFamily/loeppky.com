@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<content collectionGUID="535C5200-EB21-455A-B7D7-29247B6A7B6C">
+  <lastEdited clientType="local-build-20080722" date="2008-07-22 21:38:20 -0700"/>
+  <textBox id="generic-header-attribute" dynamic="no" visible="yes">
+    <richText>Manikin Man</richText>
+  </textBox>
+  <textBox id="generic-body-attributes" dynamic="no" visible="yes">
+    <richText>Chuck Norris is so fast he can run around the world and punch himself in the back of the head!</richText>
+  </textBox>
+  <textBox id="generic-datefield-attributes" dynamic="no" visible="yes">
+    <richText>November 2007</richText>
+  </textBox>
+  <textBox id="generic-title-attributes" dynamic="no" visible="yes">
+    <richText>Episode 2</richText>
+  </textBox>
+</content>

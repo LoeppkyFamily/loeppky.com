@@ -1,0 +1,100 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+    <head><meta name="robots" content="noindex">
+        <link rel="stylesheet" type="text/css" href="../../external/ext-2.1/resources/css/ext-all.css"/>
+        <!-- Ext dependencies -->
+        <script type="text/javascript" src="../../external/ext-2.1/adapter/ext/ext-base.js">
+        </script>
+        <script type="text/javascript" src="../../external/ext-2.1/ext-all-debug.js">
+        </script>
+        <!-- Ext extension dependencies -->
+        <script type="text/javascript" src="../../external/ext-extensions/source/widgets/form/BrowseButton-devo.js">
+        </script>
+        <!-- Application dependencies -->
+        <script type="text/javascript" src="ScreenshotsPanel-devo.js">
+        </script>
+        <!-- Bootstrap application -->
+        <script type="text/javascript">
+            Ext.onReady(function(){
+            	Ext.QuickTips.init();
+				var navHandler = function(direction){
+				    card.layout.setActiveItem('card-2');
+				};
+
+				var card = new Ext.Panel({
+				    title: 'Example Wizard',
+				    layout:'card',
+					layoutConfig : {
+						deferredRender : false
+					},
+				    activeItem: 0, // make sure the active item is set on the container config!
+				    bodyStyle: 'padding:15px',
+				    defaults: {
+				        // applied to each contained panel
+				        border:false
+				    },
+				    // just an example of one possible navigation scheme, using buttons
+				    bbar: [
+				        {
+				            id: 'move-prev',
+				            text: 'Back',
+				            handler: navHandler.createDelegate(this, [-1]),
+				            disabled: true
+				        },
+				        '->', // greedy spacer so that the buttons are aligned to each side
+				        {
+				            id: 'move-next',
+				            text: 'Next',
+				            handler: navHandler.createDelegate(this, [1])
+				        }
+				    ],
+				    // the panels (or "cards") within the layout
+				    items: [{
+						id : 'card-0',
+						tag : 'div',
+						html : 'Form post: <a href="http://extjs.com/forum/showthread.php?t=29032">http://extjs.com/forum/showthread.php?t=29032</a>'
+					}, /*new Ext.ux.ScreenshotsPanel({
+        				id : 'card-1',
+						title: 'Screenshot Adder - Debug = false, meaning Browse butons are hidden.',
+        				frame: true,
+        				debug: false
+        			}),*/ new Ext.ux.ScreenshotsPanel({
+						id : 'card-2',
+        				title: 'Screenshot Adder - Debug = true, meaning Browse butons are visible.',
+        				frame: true,
+        				debug: true
+        			})]
+				});
+				var viewport = new Ext.Viewport({
+					layout : 'fit',
+            		items: [card]
+            	});
+				/*
+            	var viewport = new Ext.Viewport({
+					layout : 'fit',
+            		items: [{
+            			xtype: 'tabpanel',
+            			items: [{
+							tag : 'div',
+							html : 'Form post: <a href="http://extjs.com/forum/showthread.php?t=29032">http://extjs.com/forum/showthread.php?t=29032</a>'
+						}, new Ext.ux.ScreenshotsPanel({
+            				title: 'Screenshot Adder - Debug = false, meaning Browse butons are hidden.',
+            				frame: true,
+            				debug: false
+            			}), new Ext.ux.ScreenshotsPanel({
+            				title: 'Screenshot Adder - Debug = true, meaning Browse butons are visible.',
+            				frame: true,
+            				debug: true
+            			})],
+						layoutOnTabChange : true,
+						activeTab : 1
+            		}]
+            	});
+            	*/
+            });
+        </script>
+        <title>Ext.ux.form.BrowseButton sample</title>
+    </head>
+    <body>
+    </body>
+</html>
